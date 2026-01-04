@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse - Your Ultimate Movie Universe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="animated-background">
+        <div class="stars-layer"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <header>
+        <h1>CineVerse</h1>
+        <p class="subtitle">Your Ultimate Movie Universe - Discover Cinematic Magic</p>
+    </header>
+
+    <div class="category-filter">
+        <button class="filter-btn active" data-category="all">All Movies</button>
+        <button class="filter-btn" data-category="sci-fi">Sci-Fi</button>
+        <button class="filter-btn" data-category="action">Action</button>
+        <button class="filter-btn" data-category="thriller">Thriller</button>
+        <button class="filter-btn" data-category="drama">Drama</button>
+        <button class="filter-btn" data-category="comedy">Comedy</button>
+        <button class="filter-btn" data-category="horror">Horror</button>
+        <button class="filter-btn" data-category="romance">Romance</button>
+        <button class="filter-btn" data-category="adventure">Adventure</button>
+        <button class="filter-btn" data-category="fantasy">Fantasy</button>
+        <button class="filter-btn" data-category="animation">Animation</button>
+    </div>
+
+    <main id="movie-container">
+        <!-- Movie cards will be dynamically inserted here -->
+    </main>
+
+    <!-- Trailer Modal -->
+    <div id="trailer-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="trailer-container"></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor Elements -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
